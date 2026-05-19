@@ -1,0 +1,49 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --win-bg: #c0c0c0;
+  --win-dark: #808080;
+  --win-light: #ffffff;
+  --win-black: #000000;
+  --win-navy: #000080;
+  --win-teal: #008080;
+  --win-blue-grad-start: #000080;
+  --win-blue-grad-end: #1084d0;
+  --win-text: #000000;
+  --win-white-input: #ffffff;
+  --win-green: #006400;
+  --win-red-dark: #8b0000;
+}
+
+html, body {
+  font-family: 'MS Sans Serif', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 11px;
+  background: var(--win-teal);
+  min-height: 100vh;
+  color: var(--win-text);
+}
+
+/* Win95 inset border */
+.border-inset {
+  border: 2px solid;
+  border-color: var(--win-dark) var(--win-light) var(--win-light) var(--win-dark);
+}
+
+/* Win95 raised border */
+.border-raised {
+  border: 2px solid;
+  border-color: var(--win-light) var(--win-dark) var(--win-dark) var(--win-light);
+}
+
+/* Scrollbar Win95 style */
+::-webkit-scrollbar { width: 16px; }
+::-webkit-scrollbar-track { background: var(--win-bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--win-bg);
+  border: 2px solid;
+  border-color: var(--win-light) var(--win-dark) var(--win-dark) var(--win-light);
+}

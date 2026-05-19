@@ -1,0 +1,569 @@
+.desktop {
+  padding: 8px;
+  min-height: 100vh;
+  background: #008080;
+}
+
+.window {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  box-shadow: 2px 2px 0 #000000;
+  margin: 0 auto;
+  max-width: 880px;
+}
+
+/* Title Bar */
+.titleBar {
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #ffffff;
+  padding: 3px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 11px;
+  user-select: none;
+}
+
+.titleBarLeft {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.titleIcon {
+  font-size: 12px;
+}
+
+.titleButtons {
+  display: flex;
+  gap: 2px;
+}
+
+.titleBtn {
+  width: 16px;
+  height: 14px;
+  background: #c0c0c0;
+  border: 1px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  font-size: 9px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #000;
+  font-family: inherit;
+  padding: 0;
+}
+
+.titleBtn:active {
+  border-color: #808080 #ffffff #ffffff #808080;
+}
+
+/* Menu Bar */
+.menuBar {
+  background: #c0c0c0;
+  padding: 1px 4px;
+  display: flex;
+  border-bottom: 1px solid #808080;
+  font-size: 11px;
+  gap: 0;
+}
+
+.menuItem {
+  padding: 2px 8px;
+  cursor: pointer;
+  color: #000;
+}
+
+.menuItem:hover {
+  background: #000080;
+  color: #fff;
+}
+
+/* Window Body */
+.windowBody {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Panel */
+.panel {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 8px;
+}
+
+.panelTitle {
+  font-weight: bold;
+  font-size: 11px;
+  margin-bottom: 8px;
+  color: #000080;
+}
+
+/* Form */
+.formRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.formLabel {
+  font-size: 11px;
+  font-weight: bold;
+  min-width: 110px;
+  padding-top: 3px;
+  color: #000;
+  flex-shrink: 0;
+}
+
+.winInput {
+  background: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 2px 4px;
+  font-size: 11px;
+  font-family: inherit;
+  flex: 1;
+  color: #000;
+  outline: none;
+  min-width: 0;
+}
+
+.winInput:focus {
+  outline: 1px dotted #000080;
+  outline-offset: -2px;
+}
+
+.winTextarea {
+  background: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 4px;
+  font-size: 11px;
+  font-family: inherit;
+  flex: 1;
+  color: #000;
+  outline: none;
+  resize: vertical;
+  min-width: 0;
+}
+
+.winTextarea:focus {
+  outline: 1px dotted #000080;
+  outline-offset: -2px;
+}
+
+/* Presets */
+.presetsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.presetGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.presetLabel {
+  font-size: 10px;
+  font-weight: bold;
+  color: #000080;
+}
+
+.winSelect {
+  background: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 2px 4px;
+  font-size: 11px;
+  font-family: inherit;
+  color: #000;
+  outline: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.statusText {
+  font-size: 10px;
+  color: #000080;
+  font-weight: bold;
+}
+
+/* Buttons */
+.winBtn {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  padding: 4px 16px;
+  font-size: 11px;
+  font-family: inherit;
+  cursor: pointer;
+  color: #000;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.winBtn:active {
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 5px 15px 3px 17px;
+}
+
+.winBtn:hover:not(:disabled) {
+  background: #d4d0c8;
+}
+
+.winBtn:disabled {
+  color: #808080;
+  cursor: not-allowed;
+}
+
+.winBtnPrimary {
+  background: #000080;
+  color: #ffffff;
+  border-color: #5555ff #000033 #000033 #5555ff;
+}
+
+.winBtnPrimary:hover:not(:disabled) {
+  background: #0000a8;
+}
+
+.winBtnPrimary:active {
+  border-color: #000033 #5555ff #5555ff #000033;
+}
+
+.winBtnPrimary:disabled {
+  background: #808080;
+  color: #c0c0c0;
+}
+
+/* Progress */
+.progressOuter {
+  background: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  height: 20px;
+  overflow: hidden;
+}
+
+.progressInner {
+  background: #000080;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 10px;
+  white-space: nowrap;
+  transition: width 0.2s ease;
+  min-width: fit-content;
+  padding: 0 4px;
+}
+
+/* Error Box */
+.errorBox {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.errorIcon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+/* Output Window */
+.outputWindow {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+}
+
+.outputTitleBar {
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #fff;
+  padding: 3px 4px;
+  font-weight: bold;
+  font-size: 11px;
+}
+
+.outputBody {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Script Sections */
+.scriptSection {
+  background: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 8px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #808080;
+}
+
+.sectionBadge {
+  background: #000080;
+  color: #ffffff;
+  padding: 2px 8px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.scriptText {
+  font-size: 12px;
+  line-height: 1.75;
+  color: #000;
+  white-space: pre-wrap;
+  font-family: inherit;
+}
+
+/* Divider */
+.divider {
+  height: 2px;
+  border-top: 1px solid #808080;
+  border-bottom: 1px solid #ffffff;
+}
+
+/* Copy Actions */
+.copyActions {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+/* Status Bar */
+.statusBar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+}
+
+.statusItem {
+  border: 1px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 1px 6px;
+  font-size: 10px;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 620px) {
+  .presetsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .formLabel {
+    min-width: 80px;
+  }
+}
+
+/* Tab Bar */
+.tabBar {
+  background: #c0c0c0;
+  padding: 4px 4px 0;
+  display: flex;
+  gap: 2px;
+  border-bottom: 2px solid #808080;
+}
+
+.tab {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #808080 #c0c0c0 #ffffff;
+  border-bottom: none;
+  padding: 3px 14px;
+  font-size: 11px;
+  font-family: inherit;
+  cursor: pointer;
+  color: #000;
+  font-weight: normal;
+  margin-bottom: -2px;
+  position: relative;
+}
+
+.tabActive {
+  background: #c0c0c0;
+  border-color: #ffffff #808080 #c0c0c0 #ffffff;
+  font-weight: bold;
+  z-index: 1;
+  padding-bottom: 5px;
+}
+
+.tab:hover:not(.tabActive) { background: #d4d0c8; }
+
+/* Status badges */
+.statusSuggested {
+  font-size: 10px;
+  color: #006400;
+  font-weight: bold;
+}
+
+.statusWarning {
+  font-size: 10px;
+  color: #8b4513;
+  font-weight: bold;
+}
+
+/* Explain text */
+.explainText {
+  font-size: 10px;
+  color: #808080;
+  margin-top: 4px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* History */
+.historyItem {
+  background: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.historyItem:hover { background: #000080; color: #ffffff; }
+.historyItem:hover .historyMeta { color: #c0c0c0; }
+
+.historyTopic { font-size: 11px; font-weight: bold; }
+.historyMeta { font-size: 10px; color: #808080; }
+
+/* Format Cards */
+.formatGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  flex: 1;
+}
+
+.formatCard {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.formatCard:hover { background: #d4d0c8; }
+
+.formatCardActive {
+  border-color: #808080 #ffffff #ffffff #808080;
+  background: #000080;
+  color: #ffffff;
+}
+
+.formatLabel { font-size: 11px; font-weight: bold; }
+.formatDesc { font-size: 10px; color: #808080; margin-top: 2px; }
+.formatCardActive .formatDesc { color: #c0c0c0; }
+
+/* Scene rows */
+.sceneRow {
+  background: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+}
+
+.sceneHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.sceneDuration {
+  font-size: 10px;
+  color: #808080;
+  border: 1px solid #808080;
+  padding: 1px 4px;
+}
+
+.scenePrompt {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #000;
+  font-family: inherit;
+}
+
+@media (max-width: 620px) {
+  .formatGrid { grid-template-columns: 1fr 1fr; }
+}
+
+/* CTA combined panel */
+.ctaRow {
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+}
+
+.ctaStyleGroup {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ctaDivider {
+  width: 1px;
+  background: #808080;
+  margin: 0 10px;
+  flex-shrink: 0;
+}
+
+.ctaPositionGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 160px;
+}
+
+.ctaPositionBtns {
+  display: flex;
+  gap: 3px;
+}
+
+@media (max-width: 500px) {
+  .ctaRow { flex-direction: column; }
+  .ctaDivider { width: 100%; height: 1px; margin: 6px 0; }
+}
